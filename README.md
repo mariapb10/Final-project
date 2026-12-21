@@ -1,5 +1,5 @@
 Patria Milagro – Abelardo de la Espriella TikTok Compilation
-About the Project
+
 
 The purpose of this project was to create a video compilation of all the times Abelardo de la Espriella said "Patria Milagro" in his TikTok videos since he became president on August 7.
 
